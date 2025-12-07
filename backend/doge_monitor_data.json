@@ -1,0 +1,20 @@
+{
+  "timestamp": "2025-12-07T20:33:22.665350",
+  "status": "doge_sniper_running",
+  "strategy_file": "okx_doge_maker_bot.py",
+  "instId": "DOGE-USDT-SWAP",
+  "market": {
+    "price": 0.1392,
+    "rsi": 46.66663762964753,
+    "ma200": 0.140604
+  },
+  "position": {
+    "size": 0,
+    "pnl_pct": 0.0,
+    "upnl": 0.0
+  },
+  "account": {
+    "balance": 0,
+    "upnl": 0.0
+  }
+}
